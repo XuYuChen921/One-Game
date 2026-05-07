@@ -1,0 +1,732 @@
+{
+  "version": "0.1",
+  "generatedAt": "2026-04-29 21:02:38",
+  "style": {
+    "name": "OneGame warm guardian VR UI placeholder",
+    "notes": [
+      "淡金、羊皮纸、深石灰、青蓝提示色。",
+      "优先用于 VR 世界内面板、神秘书本、背包、委托、交易、商店和设置。",
+      "这些 PNG 是可替换占位图，后续可用 gpt-image-2 图集重跑并覆盖。"
+    ]
+  },
+  "assets": [
+    {
+      "name": "ui_panel_book_page",
+      "category": "core",
+      "size": [
+        768,
+        1024
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_panel_book_page.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_panel_book_page.png"
+    },
+    {
+      "name": "ui_panel_dark_large",
+      "category": "core",
+      "size": [
+        768,
+        512
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_panel_dark_large.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_panel_dark_large.png"
+    },
+    {
+      "name": "ui_panel_modal",
+      "category": "core",
+      "size": [
+        640,
+        420
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_panel_modal.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_panel_modal.png"
+    },
+    {
+      "name": "ui_tooltip_panel",
+      "category": "core",
+      "size": [
+        420,
+        180
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_tooltip_panel.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_tooltip_panel.png"
+    },
+    {
+      "name": "ui_button_primary",
+      "category": "core",
+      "size": [
+        320,
+        96
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_button_primary.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_button_primary.png"
+    },
+    {
+      "name": "ui_button_secondary",
+      "category": "core",
+      "size": [
+        320,
+        96
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_button_secondary.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_button_secondary.png"
+    },
+    {
+      "name": "ui_button_danger",
+      "category": "core",
+      "size": [
+        320,
+        96
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_button_danger.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_button_danger.png"
+    },
+    {
+      "name": "ui_button_disabled",
+      "category": "core",
+      "size": [
+        320,
+        96
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_button_disabled.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_button_disabled.png"
+    },
+    {
+      "name": "ui_tab_active",
+      "category": "core",
+      "size": [
+        220,
+        96
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_tab_active.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_tab_active.png"
+    },
+    {
+      "name": "ui_tab_inactive",
+      "category": "core",
+      "size": [
+        220,
+        96
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_tab_inactive.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_tab_inactive.png"
+    },
+    {
+      "name": "ui_inventory_slot_empty",
+      "category": "core",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_inventory_slot_empty.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_inventory_slot_empty.png"
+    },
+    {
+      "name": "ui_inventory_slot_hover",
+      "category": "core",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_inventory_slot_hover.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_inventory_slot_hover.png"
+    },
+    {
+      "name": "ui_inventory_slot_locked",
+      "category": "core",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_inventory_slot_locked.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_inventory_slot_locked.png"
+    },
+    {
+      "name": "ui_inventory_slot_quest",
+      "category": "core",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_inventory_slot_quest.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_inventory_slot_quest.png"
+    },
+    {
+      "name": "ui_rarity_common",
+      "category": "core",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_rarity_common.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_rarity_common.png"
+    },
+    {
+      "name": "ui_rarity_uncommon",
+      "category": "core",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_rarity_uncommon.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_rarity_uncommon.png"
+    },
+    {
+      "name": "ui_rarity_rare",
+      "category": "core",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_rarity_rare.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_rarity_rare.png"
+    },
+    {
+      "name": "ui_rarity_epic",
+      "category": "core",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_rarity_epic.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_rarity_epic.png"
+    },
+    {
+      "name": "ui_bar_health",
+      "category": "core",
+      "size": [
+        512,
+        72
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_health.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_health.png"
+    },
+    {
+      "name": "ui_bar_stamina",
+      "category": "core",
+      "size": [
+        512,
+        72
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_stamina.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_stamina.png"
+    },
+    {
+      "name": "ui_bar_hunger",
+      "category": "core",
+      "size": [
+        512,
+        72
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_hunger.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_hunger.png"
+    },
+    {
+      "name": "ui_bar_thirst",
+      "category": "core",
+      "size": [
+        512,
+        72
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_thirst.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_thirst.png"
+    },
+    {
+      "name": "ui_bar_mind",
+      "category": "core",
+      "size": [
+        512,
+        72
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_mind.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Core/ui_bar_mind.png"
+    },
+    {
+      "name": "ui_icon_health",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_health.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_health.png"
+    },
+    {
+      "name": "ui_icon_stamina",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_stamina.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_stamina.png"
+    },
+    {
+      "name": "ui_icon_hunger",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_hunger.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_hunger.png"
+    },
+    {
+      "name": "ui_icon_thirst",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_thirst.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_thirst.png"
+    },
+    {
+      "name": "ui_icon_mind",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_mind.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_mind.png"
+    },
+    {
+      "name": "ui_icon_coin",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_coin.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_coin.png"
+    },
+    {
+      "name": "ui_icon_wood",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_wood.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_wood.png"
+    },
+    {
+      "name": "ui_icon_stone",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_stone.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_stone.png"
+    },
+    {
+      "name": "ui_icon_ore",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_ore.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_ore.png"
+    },
+    {
+      "name": "ui_icon_herb",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_herb.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_herb.png"
+    },
+    {
+      "name": "ui_icon_food",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_food.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_food.png"
+    },
+    {
+      "name": "ui_icon_potion",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_potion.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_potion.png"
+    },
+    {
+      "name": "ui_icon_sword",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_sword.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_sword.png"
+    },
+    {
+      "name": "ui_icon_shield",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_shield.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_shield.png"
+    },
+    {
+      "name": "ui_icon_staff",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_staff.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_staff.png"
+    },
+    {
+      "name": "ui_icon_bow",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_bow.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_bow.png"
+    },
+    {
+      "name": "ui_icon_gun",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_gun.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_gun.png"
+    },
+    {
+      "name": "ui_icon_hammer",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_hammer.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_hammer.png"
+    },
+    {
+      "name": "ui_icon_pickaxe",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_pickaxe.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_pickaxe.png"
+    },
+    {
+      "name": "ui_icon_book",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_book.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_book.png"
+    },
+    {
+      "name": "ui_icon_quest",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_quest.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_quest.png"
+    },
+    {
+      "name": "ui_icon_commission",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_commission.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_commission.png"
+    },
+    {
+      "name": "ui_icon_trade",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_trade.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_trade.png"
+    },
+    {
+      "name": "ui_icon_guild",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_guild.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_guild.png"
+    },
+    {
+      "name": "ui_icon_home",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_home.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_home.png"
+    },
+    {
+      "name": "ui_icon_portal",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_portal.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_portal.png"
+    },
+    {
+      "name": "ui_icon_dungeon",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_dungeon.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_dungeon.png"
+    },
+    {
+      "name": "ui_icon_settings",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_settings.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_settings.png"
+    },
+    {
+      "name": "ui_icon_voice",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_voice.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_voice.png"
+    },
+    {
+      "name": "ui_icon_warning",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_warning.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_warning.png"
+    },
+    {
+      "name": "ui_icon_lock",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_lock.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_lock.png"
+    },
+    {
+      "name": "ui_icon_check",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_check.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_check.png"
+    },
+    {
+      "name": "ui_icon_close",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_close.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_close.png"
+    },
+    {
+      "name": "ui_icon_pet",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_pet.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_pet.png"
+    },
+    {
+      "name": "ui_icon_farm",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_farm.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_farm.png"
+    },
+    {
+      "name": "ui_icon_fish",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_fish.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_fish.png"
+    },
+    {
+      "name": "ui_icon_map",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_map.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_map.png"
+    },
+    {
+      "name": "ui_icon_clue",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_clue.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_clue.png"
+    },
+    {
+      "name": "ui_icon_event",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_event.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_event.png"
+    },
+    {
+      "name": "ui_icon_storage",
+      "category": "icons",
+      "size": [
+        128,
+        128
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_storage.png",
+      "unityPath": "Assets/Gameplay/OneGamePrototype/UIArt/Generated/Icons/ui_icon_storage.png"
+    }
+  ],
+  "mockups": [
+    {
+      "name": "ui_mockup_mystic_book_home",
+      "category": "mockups",
+      "size": [
+        1536,
+        1024
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Mockups/ui_mockup_mystic_book_home.png"
+    },
+    {
+      "name": "ui_mockup_inventory",
+      "category": "mockups",
+      "size": [
+        1536,
+        1024
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Mockups/ui_mockup_inventory.png"
+    },
+    {
+      "name": "ui_mockup_commission_board",
+      "category": "mockups",
+      "size": [
+        1536,
+        1024
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Mockups/ui_mockup_commission_board.png"
+    },
+    {
+      "name": "ui_mockup_trade",
+      "category": "mockups",
+      "size": [
+        1536,
+        1024
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Mockups/ui_mockup_trade.png"
+    },
+    {
+      "name": "ui_mockup_vendor",
+      "category": "mockups",
+      "size": [
+        1536,
+        1024
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Mockups/ui_mockup_vendor.png"
+    },
+    {
+      "name": "ui_mockup_adventure_group",
+      "category": "mockups",
+      "size": [
+        1536,
+        1024
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Mockups/ui_mockup_adventure_group.png"
+    },
+    {
+      "name": "ui_mockup_audio_settings",
+      "category": "mockups",
+      "size": [
+        1536,
+        1024
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Mockups/ui_mockup_audio_settings.png"
+    },
+    {
+      "name": "ui_mockup_dungeon_reward",
+      "category": "mockups",
+      "size": [
+        1536,
+        1024
+      ],
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/Generated/Mockups/ui_mockup_dungeon_reward.png"
+    }
+  ],
+  "sourceSheets": [
+    {
+      "name": "OG_UI_SourceSheet_Core",
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/SourceSheets/OG_UI_SourceSheet_Core.png",
+      "meta": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/SourceSheets/OG_UI_SourceSheet_Core.json",
+      "count": 23
+    },
+    {
+      "name": "OG_UI_SourceSheet_Icons",
+      "path": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/SourceSheets/OG_UI_SourceSheet_Icons.png",
+      "meta": "/Users/ares/Desktop/OneGame/xr_application_template/Assets/Gameplay/OneGamePrototype/UIArt/SourceSheets/OG_UI_SourceSheet_Icons.json",
+      "count": 40
+    }
+  ]
+}

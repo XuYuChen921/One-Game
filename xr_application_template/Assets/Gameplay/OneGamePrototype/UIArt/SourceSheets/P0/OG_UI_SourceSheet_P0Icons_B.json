@@ -1,0 +1,524 @@
+[
+  {
+    "name": "ui_p0_dungeon_first_clear_badge",
+    "rect": [
+      0,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_dungeon_repeat_reward_badge",
+    "rect": [
+      256,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_dungeon_durability_loss",
+    "rect": [
+      512,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_pet_injured_badge",
+    "rect": [
+      768,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_pet_low_loyalty_badge",
+    "rect": [
+      1024,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_farm_ready_badge",
+    "rect": [
+      0,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_livestock_feed_badge",
+    "rect": [
+      256,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_build_locked_warning",
+    "rect": [
+      512,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_water",
+    "rect": [
+      768,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_berry",
+    "rect": [
+      1024,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_meat",
+    "rect": [
+      0,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_bread",
+    "rect": [
+      256,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_plank",
+    "rect": [
+      512,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_leather",
+    "rect": [
+      768,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_cloth",
+    "rect": [
+      1024,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_ingot",
+    "rect": [
+      0,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_gunpowder",
+    "rect": [
+      256,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_arrow",
+    "rect": [
+      512,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_bullet",
+    "rect": [
+      768,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_axe",
+    "rect": [
+      1024,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_fishing_rod",
+    "rect": [
+      0,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_hoe",
+    "rect": [
+      256,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_sickle",
+    "rect": [
+      512,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_alchemy_pot",
+    "rect": [
+      768,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_forge",
+    "rect": [
+      1024,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_repair_hammer",
+    "rect": [
+      0,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_contract_stone",
+    "rect": [
+      256,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_cage",
+    "rect": [
+      512,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_fireball",
+    "rect": [
+      768,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_heal_spell",
+    "rect": [
+      1024,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_barrier_spell",
+    "rect": [
+      0,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_light_spell",
+    "rect": [
+      256,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_trap",
+    "rect": [
+      512,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_throwable",
+    "rect": [
+      768,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_poison",
+    "rect": [
+      1024,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_bleed",
+    "rect": [
+      0,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_safe_zone",
+    "rect": [
+      256,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_night",
+    "rect": [
+      512,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_main_quest",
+    "rect": [
+      768,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_side_quest",
+    "rect": [
+      1024,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_daily_commission",
+    "rect": [
+      0,
+      2048,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_guild_commission",
+    "rect": [
+      256,
+      2048,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_recipe",
+    "rect": [
+      512,
+      2048,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_quality",
+    "rect": [
+      768,
+      2048,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_success_rate",
+    "rect": [
+      1024,
+      2048,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_enchant",
+    "rect": [
+      0,
+      2304,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_identify",
+    "rect": [
+      256,
+      2304,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_team",
+    "rect": [
+      512,
+      2304,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_friend",
+    "rect": [
+      768,
+      2304,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_permission",
+    "rect": [
+      1024,
+      2304,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_log",
+    "rect": [
+      0,
+      2560,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_sort",
+    "rect": [
+      256,
+      2560,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_filter",
+    "rect": [
+      512,
+      2560,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_search",
+    "rect": [
+      768,
+      2560,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_comfort",
+    "rect": [
+      1024,
+      2560,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_save",
+    "rect": [
+      0,
+      2816,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_back",
+    "rect": [
+      256,
+      2816,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_icon_page",
+    "rect": [
+      512,
+      2816,
+      256,
+      256
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be1286c6edba44fb6a28fbf1e1ae587b, type: 3}
+  m_Name: OG_Recipe_alchemy_minor_potion
+  m_EditorClassIdentifier: 
+  recipeId: alchemy_minor_potion
+  displayName: "\u8C03\u5236\u5C0F\u578B\u836F\u5242"
+  stationType: "\u70BC\u836F\u7089"
+  requiredItems:
+  - itemId: herb
+    count: 2
+  - itemId: water_flask
+    count: 1
+  outputItemId: potion_minor
+  outputCount: 1
+  outputMaxStackOverride: 5

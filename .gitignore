@@ -1,0 +1,59 @@
+# macOS / editor
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.idea/
+.vscode/
+*.swp
+*.tmp
+__pycache__/
+*.pyc
+
+# Unity generated folders
+**/Library/
+**/Temp/
+**/Obj/
+**/Build/
+**/Builds/
+**/Logs/
+**/UserSettings/
+**/MemoryCaptures/
+**/Recordings/
+**/*BurstDebugInformation_DoNotShip/
+**/*_BurstDebugInformation_DoNotShip/
+
+# Unity generated project files
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity / Rider / Visual Studio generated files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# Build artifacts and local downloads
+*.apk
+*.aab
+*.ipa
+*.unitypackage
+*.zip
+mono_crash*.json
+**/.codex/longrun/downloads/
+**/.codex/longrun/work/
+**/.codex/longrun/backups/
+
+# Local automation/runtime output that should not define source state
+**/.codex/longrun/tmp/
+**/.codex/longrun/cache/

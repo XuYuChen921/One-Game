@@ -1,0 +1,362 @@
+[
+  {
+    "name": "ui_p0_shop_slot_buyable",
+    "rect": [
+      0,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_shop_slot_insufficient_gold",
+    "rect": [
+      256,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_shop_slot_sold_out",
+    "rect": [
+      512,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_shop_slot_level_locked",
+    "rect": [
+      768,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_shop_price_tag",
+    "rect": [
+      0,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_shop_stock_tag",
+    "rect": [
+      256,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_slot_local",
+    "rect": [
+      512,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_slot_remote",
+    "rect": [
+      768,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_slot_local_locked",
+    "rect": [
+      0,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_slot_remote_locked",
+    "rect": [
+      256,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_slot_changed",
+    "rect": [
+      512,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_confirm_bar",
+    "rect": [
+      768,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_cancel_bar",
+    "rect": [
+      0,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_warning_changed",
+    "rect": [
+      256,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_gold_input",
+    "rect": [
+      512,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_trade_empty_side",
+    "rect": [
+      768,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_recipe_ready",
+    "rect": [
+      0,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_recipe_missing_material",
+    "rect": [
+      256,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_recipe_missing_tool",
+    "rect": [
+      512,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_recipe_level_locked",
+    "rect": [
+      768,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_material_slot_ready",
+    "rect": [
+      0,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_material_slot_missing",
+    "rect": [
+      256,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_tool_slot_ready",
+    "rect": [
+      512,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_tool_slot_missing",
+    "rect": [
+      768,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_progress",
+    "rect": [
+      0,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_quality_common",
+    "rect": [
+      256,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_quality_good",
+    "rect": [
+      512,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_quality_rare",
+    "rect": [
+      768,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_quality_epic",
+    "rect": [
+      0,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_success_rate",
+    "rect": [
+      256,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_repair_cost",
+    "rect": [
+      512,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_craft_result_panel",
+    "rect": [
+      768,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_healthbar_enemy_normal",
+    "rect": [
+      0,
+      2048,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_healthbar_enemy_elite",
+    "rect": [
+      256,
+      2048,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_healthbar_boss",
+    "rect": [
+      512,
+      2048,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_dungeon_entry_card",
+    "rect": [
+      768,
+      2048,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_dungeon_room_progress",
+    "rect": [
+      0,
+      2304,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_dungeon_remaining_enemy",
+    "rect": [
+      256,
+      2304,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_dungeon_reward_slot",
+    "rect": [
+      512,
+      2304,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_dungeon_reward_rare_slot",
+    "rect": [
+      768,
+      2304,
+      256,
+      256
+    ]
+  }
+]

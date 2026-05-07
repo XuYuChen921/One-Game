@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9236f46cbec3547ce8412175b5606dd5, type: 3}
+  m_Name: OG_Quest_trade_dummy
+  m_EditorClassIdentifier: 
+  questId: trade_dummy
+  displayName: "\u4EA4\u6613\u5047\u4EBA\u6D4B\u8BD5"
+  category: "\u6D4B\u8BD5"
+  summary: 
+  repeatable: 0
+  prerequisiteQuestIds: []

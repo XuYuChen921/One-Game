@@ -1,0 +1,290 @@
+[
+  {
+    "name": "ui_p0_notice_pickup",
+    "rect": [
+      0,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_gold_delta",
+    "rect": [
+      256,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_bag_full",
+    "rect": [
+      512,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_low_health",
+    "rect": [
+      768,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_low_stamina",
+    "rect": [
+      0,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_hunger_danger",
+    "rect": [
+      256,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_thirst_danger",
+    "rect": [
+      512,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_material_missing",
+    "rect": [
+      768,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_level_locked",
+    "rect": [
+      0,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_interaction_prompt",
+    "rect": [
+      256,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_interaction_unavailable",
+    "rect": [
+      512,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_protected_area",
+    "rect": [
+      768,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_night_danger",
+    "rect": [
+      0,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_durability_broken",
+    "rect": [
+      256,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_ammo_missing",
+    "rect": [
+      512,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_notice_risky_confirm",
+    "rect": [
+      768,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_card_available",
+    "rect": [
+      0,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_card_active",
+    "rect": [
+      256,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_card_complete",
+    "rect": [
+      512,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_card_failed",
+    "rect": [
+      768,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_card_locked",
+    "rect": [
+      0,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_card_tracked",
+    "rect": [
+      256,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_reward_strip",
+    "rect": [
+      512,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_objective_row",
+    "rect": [
+      768,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_progress_row",
+    "rect": [
+      0,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_rank_f",
+    "rect": [
+      256,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_rank_e",
+    "rect": [
+      512,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_rank_d",
+    "rect": [
+      768,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_rank_c",
+    "rect": [
+      0,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_mainline",
+    "rect": [
+      256,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_daily",
+    "rect": [
+      512,
+      1792,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_p0_task_guild",
+    "rect": [
+      768,
+      1792,
+      256,
+      256
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9236f46cbec3547ce8412175b5606dd5, type: 3}
+  m_Name: OG_Quest_crack_event
+  m_EditorClassIdentifier: 
+  questId: crack_event
+  displayName: "\u88C2\u7EB9\u7A33\u5B9A\u59D4\u6258"
+  category: "\u4E8B\u4EF6"
+  summary: 
+  repeatable: 1
+  prerequisiteQuestIds: []

@@ -1,0 +1,362 @@
+[
+  {
+    "name": "ui_icon_health",
+    "rect": [
+      0,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_stamina",
+    "rect": [
+      256,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_hunger",
+    "rect": [
+      512,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_thirst",
+    "rect": [
+      768,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_mind",
+    "rect": [
+      1024,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_coin",
+    "rect": [
+      1280,
+      0,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_wood",
+    "rect": [
+      0,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_stone",
+    "rect": [
+      256,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_ore",
+    "rect": [
+      512,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_herb",
+    "rect": [
+      768,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_food",
+    "rect": [
+      1024,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_potion",
+    "rect": [
+      1280,
+      256,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_sword",
+    "rect": [
+      0,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_shield",
+    "rect": [
+      256,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_staff",
+    "rect": [
+      512,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_bow",
+    "rect": [
+      768,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_gun",
+    "rect": [
+      1024,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_hammer",
+    "rect": [
+      1280,
+      512,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_pickaxe",
+    "rect": [
+      0,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_book",
+    "rect": [
+      256,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_quest",
+    "rect": [
+      512,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_commission",
+    "rect": [
+      768,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_trade",
+    "rect": [
+      1024,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_guild",
+    "rect": [
+      1280,
+      768,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_home",
+    "rect": [
+      0,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_portal",
+    "rect": [
+      256,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_dungeon",
+    "rect": [
+      512,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_settings",
+    "rect": [
+      768,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_voice",
+    "rect": [
+      1024,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_warning",
+    "rect": [
+      1280,
+      1024,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_lock",
+    "rect": [
+      0,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_check",
+    "rect": [
+      256,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_close",
+    "rect": [
+      512,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_pet",
+    "rect": [
+      768,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_farm",
+    "rect": [
+      1024,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_fish",
+    "rect": [
+      1280,
+      1280,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_map",
+    "rect": [
+      0,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_clue",
+    "rect": [
+      256,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_event",
+    "rect": [
+      512,
+      1536,
+      256,
+      256
+    ]
+  },
+  {
+    "name": "ui_icon_storage",
+    "rect": [
+      768,
+      1536,
+      256,
+      256
+    ]
+  }
+]

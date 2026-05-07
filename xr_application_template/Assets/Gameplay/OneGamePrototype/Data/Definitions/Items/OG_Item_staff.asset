@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7781507ebe724892b1bb7b4ba8b6ee4, type: 3}
+  m_Name: OG_Item_staff
+  m_EditorClassIdentifier: 
+  itemId: staff
+  displayName: "\u5B66\u5F92\u6CD5\u6756"
+  category: "\u6B66\u5668"
+  maxStack: 1
+  defaultDurability: 100
