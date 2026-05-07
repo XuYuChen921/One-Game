@@ -140,6 +140,7 @@ namespace OneGamePrototype.EditorTools {
 
             CreateLabel(rack.transform, "BNG 武器 / 弹药 / 生活工具分桌", new Vector3(-0.7f, 1.72f, -0.9f), 0.72f);
             EnsureSceneDamageBridges(sceneRoot);
+            RemoveGeneratedMissingMeshFilters(rack);
         }
 
         static void InstallAmmoSupplies(Transform parent) {
@@ -480,6 +481,39 @@ namespace OneGamePrototype.EditorTools {
             adapter.forceRaycastMode = true;
             adapter.enableMeleeFallback = true;
             adapter.ApplyConfiguration();
+        }
+
+        static void RemoveGeneratedMissingMeshFilters(GameObject root) {
+            if (root == null) {
+                return;
+            }
+
+            var filters = root.GetComponentsInChildren<MeshFilter>(true);
+            foreach (var filter in filters) {
+                if (filter == null || filter.sharedMesh != null || !HasBrokenMeshReference(filter)) {
+                    continue;
+                }
+
+                var renderer = filter.GetComponent<MeshRenderer>();
+                if (renderer != null) {
+                    UnityEngine.Object.DestroyImmediate(renderer);
+                }
+
+                UnityEngine.Object.DestroyImmediate(filter);
+            }
+        }
+
+        static bool HasBrokenMeshReference(MeshFilter filter) {
+            if (filter == null) {
+                return false;
+            }
+
+            var serializedObject = new SerializedObject(filter);
+            var mesh = serializedObject.FindProperty("m_Mesh");
+            return mesh != null
+                && mesh.propertyType == SerializedPropertyType.ObjectReference
+                && mesh.objectReferenceValue == null
+                && mesh.objectReferenceInstanceIDValue != 0;
         }
 
         static GameObject InstantiateSupplyPrefab(BNGTutorialSupplySpec spec, Transform parent) {

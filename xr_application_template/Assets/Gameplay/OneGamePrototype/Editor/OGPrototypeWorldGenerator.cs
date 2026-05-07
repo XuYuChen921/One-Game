@@ -131,6 +131,8 @@ namespace OneGamePrototype.EditorTools {
             report.AppendLine("- Scene travel uses the newbie village as the public hub, while the home meadow stays a private soul-anchor space.");
             report.AppendLine("- Arrival spawn points are placed beside the correct reverse portal, kept outside confirm distance, and rotated toward current scene content.");
             report.AppendLine("- `PlayerStart` is reserved for first entry, death/fallback recovery, and editor smoke testing; normal cross-scene travel targets named `From...` spawns.");
+            report.AppendLine("- Ecology volumes now drive shade, water, fire safety, heat, and poison mist effects through `OGEnvironmentVolume` plus `OGPlayerEnvironmentSensor`.");
+            report.AppendLine("- Animals and monsters use `OGCreatureHabitAgent`: small animals react to bait and player distance, while wolves/spiders reduce aggression near fire.");
 
             File.WriteAllText(Path.Combine(DataPath, "OG_GreyboxLayoutReport.md"), report.ToString());
             AssetDatabase.Refresh();
@@ -182,6 +184,7 @@ namespace OneGamePrototype.EditorTools {
             var runtime = new GameObject("OG_Runtime");
             runtime.AddComponent<OGGameState>();
             runtime.AddComponent<OGPlayerVitals>();
+            runtime.AddComponent<OGPlayerEnvironmentSensor>();
             runtime.AddComponent<OGSceneSpawnResolver>();
             ConfigureMovementTuner(runtime.AddComponent<OGPlayerMovementTuner>());
             runtime.AddComponent<OGKeyboardVRInputMapper>();
@@ -269,10 +272,14 @@ namespace OneGamePrototype.EditorTools {
             AddResourceGrid(root, "Home_Tree", ResourceKind.Tree, new Vector3(-20f, 0f, 8f), 3, 3, 4f);
             AddResourceGrid(root, "Home_Rock", ResourceKind.Rock, new Vector3(8f, 0f, 10f), 3, 2, 3.5f);
             AddRiver(root, new Vector3(0f, 0.02f, 17f), new Vector3(26f, 0.05f, 3f));
+            AddEnvironmentVolume(root, "Home_Shade", OGEnvironmentEffectType.Shade, new Vector3(-18f, 0.8f, 10f), new Vector3(16f, 1.6f, 12f), Materials["TransparentGreen"], "家园树荫：口渴下降变慢");
+            AddEnvironmentVolume(root, "Home_Water", OGEnvironmentEffectType.WaterSource, new Vector3(0f, 0.8f, 17f), new Vector3(28f, 1.6f, 4.5f), Materials["TransparentBlue"], "家园水源：靠近缓慢补水");
+            AddBaitPoint(root, "Home_RabbitFeed", new Vector3(-3f, 0.25f, 7f), "vegetable", Materials["QuestYellow"], "蔬菜饲料：吸引兔子");
 
-            for (int i = 0; i < 4; i++) {
-                AddPet(root, "Home", "小动物", new Vector3(-4f + i * 2f, 0f, 8f), false);
-            }
+            AddAnimal(root, "Home", "兔子", OGCreatureHabitKind.Rabbit, new Vector3(-4f, 0f, 8f), Materials["PetTeal"]);
+            AddAnimal(root, "Home", "小鸟", OGCreatureHabitKind.Bird, new Vector3(-1.5f, 0f, 8f), Materials["QuestYellow"]);
+            AddAnimal(root, "Home", "兔子", OGCreatureHabitKind.Rabbit, new Vector3(1.5f, 0f, 8f), Materials["PetTeal"]);
+            AddAnimal(root, "Home", "小鸟", OGCreatureHabitKind.Bird, new Vector3(4f, 0f, 8f), Materials["QuestYellow"]);
 
             Vector3 villageGate = new Vector3(0f, 0f, 26f);
             Vector3 tutorialMemoryGate = new Vector3(8f, 0f, 24f);
@@ -324,20 +331,29 @@ namespace OneGamePrototype.EditorTools {
             AddResourceGrid(root, "Forest_Tree", ResourceKind.Tree, new Vector3(-35f, 0f, -4f), 6, 5, 7f);
             AddResourceGrid(root, "Forest_Rock", ResourceKind.Rock, new Vector3(18f, 0f, 0f), 4, 3, 5f);
             AddPickupLine(root, "Forest_Herb", "herb", "草药", Materials["Herb"], new Vector3(-12f, 0f, 10f), 10, 2f);
+            AddEnvironmentVolume(root, "Forest_Shade_West", OGEnvironmentEffectType.Shade, new Vector3(-28f, 0.8f, 6f), new Vector3(24f, 1.6f, 28f), Materials["TransparentGreen"], "林下树荫：口渴下降变慢");
+            AddEnvironmentVolume(root, "Forest_Stream", OGEnvironmentEffectType.WaterSource, new Vector3(14f, 0.8f, 4f), new Vector3(22f, 1.6f, 4f), Materials["TransparentBlue"], "林间小溪：靠近缓慢补水");
+            AddEnvironmentVolume(root, "Forest_CampFire", OGEnvironmentEffectType.FireLight, new Vector3(-4f, 0.9f, 5.5f), new Vector3(9f, 1.8f, 9f), Materials["TransparentYellow"], "守林营地火光：夜晚更安全");
+            AddFireVisual(root, "Forest_CampFire_Visual", new Vector3(-4f, 0f, 5.5f));
+            AddBaitPoint(root, "Forest_RabbitFeed", new Vector3(-8f, 0.25f, 9f), "vegetable", Materials["QuestYellow"], "蔬菜饲料：兔子会靠近");
+            AddBaitPoint(root, "Forest_BirdSeed", new Vector3(-3f, 0.25f, 11f), "seed", Materials["Herb"], "谷粒：小鸟会靠近");
+            AddAnimal(root, "Forest", "兔子", OGCreatureHabitKind.Rabbit, new Vector3(-10f, 0f, 8f), Materials["PetTeal"]);
+            AddAnimal(root, "Forest", "兔子", OGCreatureHabitKind.Rabbit, new Vector3(-6f, 0f, 12f), Materials["PetTeal"]);
+            AddAnimal(root, "Forest", "小鸟", OGCreatureHabitKind.Bird, new Vector3(-1f, 0f, 12f), Materials["QuestYellow"]);
 
             AddNPC(root, "Forest", 0, "巡林人", new Vector3(-4f, 0f, 4f), Materials["NpcCommon"],
-                new[] { "白天还算安静，夜里就不一样了。记得留一条回去的路。", "枯树附近的蛛网不太正常。" },
+                new[] { "白天还算安静，夜里就不一样了。记得留一条回去的路。", "树荫能省水，火光能让狼和毒蛛离远一点。", "枯树附近的蛛网不太正常。" },
                 "forest_entry", "herb", 3, 35, "arrow_basic", "基础箭矢");
 
             for (int i = 0; i < 6; i++) {
-                AddEnemy(root, "Forest", "森林狼", new Vector3(12f + i * 2.2f, 0f, 10f + (i % 2) * 4f), Materials["EnemyRed"], 45f, true);
+                ConfigureCreatureHabit(AddEnemy(root, "Forest", "森林狼", new Vector3(12f + i * 2.2f, 0f, 10f + (i % 2) * 4f), Materials["EnemyRed"], 45f, true), OGCreatureHabitKind.Wolf);
             }
 
             for (int i = 0; i < 5; i++) {
-                AddEnemy(root, "Forest", "毒蛛", new Vector3(-18f + i * 2.5f, 0f, 18f), Materials["EnemyPurple"], 35f, true);
+                ConfigureCreatureHabit(AddEnemy(root, "Forest", "毒蛛", new Vector3(-18f + i * 2.5f, 0f, 18f), Materials["EnemyPurple"], 35f, true), OGCreatureHabitKind.Spider);
             }
 
-            AddPet(root, "Forest", "幼狼", new Vector3(8f, 0f, 5f), true);
+            ConfigureCreatureHabit(AddPet(root, "Forest", "幼狼", new Vector3(8f, 0f, 5f), true), OGCreatureHabitKind.Wolf);
             AddProgressMarker(root, "调查森林入口", new Vector3(0f, 0.05f, 7f), "forest_entry_recorded", "commission_forest_scout", "林口地图记录完成。", Materials["QuestYellow"], "委托：调查森林入口");
             AddProgressMarker(root, "清理蛛网 1", new Vector3(-14f, 0.05f, 16f), "spider_web_1", "commission_spider_web", "蛛网 1 已清理。", Materials["TransparentPurple"], "委托：清理林口蛛网 1/2");
             AddProgressMarker(root, "清理蛛网 2", new Vector3(-20f, 0.05f, 16f), "spider_web_2", "commission_spider_web", "蛛网 2 已清理。", Materials["TransparentPurple"], "委托：清理林口蛛网 2/2");
@@ -367,10 +383,11 @@ namespace OneGamePrototype.EditorTools {
             AddResourceGrid(root, "Mine_Ore", ResourceKind.Ore, new Vector3(-24f, 0f, 2f), 5, 4, 5f);
             AddResourceGrid(root, "Mine_Rock", ResourceKind.Rock, new Vector3(10f, 0f, 0f), 4, 3, 5f);
             AddMineSupports(root);
+            AddEnvironmentVolume(root, "Mine_DeepHeat", OGEnvironmentEffectType.Heat, new Vector3(0f, 0.8f, 16f), new Vector3(12f, 1.6f, 14f), Materials["TransparentYellow"], "矿道热区：口渴加快");
             AddProgressMarker(root, "矿道安全记录", new Vector3(0f, 0.05f, 6f), "mine_safety_recorded", "mine_entry", "矿道入口记录完成。", Materials["QuestYellow"], "矿道目标：采矿 / 裂纹 / 矿兽 / 深层入口");
 
             for (int i = 0; i < 8; i++) {
-                AddEnemy(root, "Mine", "矿兽", new Vector3(-8f + i * 2.5f, 0f, 18f + (i % 2) * 4f), Materials["EnemyBlack"], 55f, false);
+                ConfigureCreatureHabit(AddEnemy(root, "Mine", "矿兽", new Vector3(-8f + i * 2.5f, 0f, 18f + (i % 2) * 4f), Materials["EnemyBlack"], 55f, false), OGCreatureHabitKind.MineBeast);
             }
 
             AddCrackEvent(root, new Vector3(0f, 0.05f, 14f));
@@ -395,8 +412,18 @@ namespace OneGamePrototype.EditorTools {
             for (int room = 0; room < rooms; room++) {
                 float z = room * 16f + 4f;
                 AddRoom(root, spec.Key, room, z, Materials["Stone"]);
+                if (enemyPrefix.Contains("毒蛛")) {
+                    AddEnvironmentVolume(root, "SpiderMist_" + room, OGEnvironmentEffectType.PoisonMist, new Vector3(0f, 0.8f, z + 2f), new Vector3(12f, 1.6f, 8f), Materials["TransparentPurple"], "毒蛛毒雾：停留会受伤");
+                }
+
                 for (int i = 0; i < room + 2; i++) {
-                    AddEnemy(root, spec.Key, enemyPrefix + " " + (room + 1) + "-" + (i + 1), new Vector3(-4f + i * 4f, 0f, z + 2f), enemyMaterial, room == rooms - 1 && i == room + 1 ? 90f : 35f, room == 0);
+                    var enemy = AddEnemy(root, spec.Key, enemyPrefix + " " + (room + 1) + "-" + (i + 1), new Vector3(-4f + i * 4f, 0f, z + 2f), enemyMaterial, room == rooms - 1 && i == room + 1 ? 90f : 35f, room == 0);
+                    if (enemyPrefix.Contains("毒蛛")) {
+                        ConfigureCreatureHabit(enemy, OGCreatureHabitKind.Spider);
+                    }
+                    else if (enemyPrefix.Contains("狼")) {
+                        ConfigureCreatureHabit(enemy, OGCreatureHabitKind.Wolf);
+                    }
                 }
             }
 
@@ -645,6 +672,10 @@ namespace OneGamePrototype.EditorTools {
                 quest.rewardGold = rewardGold;
                 quest.rewardItemId = rewardItemId;
                 quest.rewardItemName = rewardItemName;
+
+                var memory = npc.AddComponent<OGNpcMemory>();
+                memory.npcId = scene.ToLowerInvariant() + "_" + SafeName(name);
+                memory.relationName = name;
             }
 
             AddInteractionTrigger(npc, actor, 1.8f);
@@ -701,7 +732,7 @@ namespace OneGamePrototype.EditorTools {
             AddLabel(door, name, Vector3.up * 1.4f, 0.08f);
         }
 
-        static void AddPet(Transform root, string scene, string name, Vector3 pos, bool tameable) {
+        static GameObject AddPet(Transform root, string scene, string name, Vector3 pos, bool tameable) {
             var pet = new GameObject("OG_" + scene + "_Pet_" + SafeName(name));
             pet.transform.SetParent(root);
             pet.transform.position = pos;
@@ -722,6 +753,49 @@ namespace OneGamePrototype.EditorTools {
             }
 
             AddLabel(pet, tameable ? name + "（可驯服）" : name, Vector3.up * 1.3f, 0.08f);
+            return pet;
+        }
+
+        static GameObject AddAnimal(Transform root, string scene, string name, OGCreatureHabitKind kind, Vector3 pos, Material mat) {
+            var animal = new GameObject("OG_" + scene + "_Animal_" + SafeName(name));
+            animal.transform.SetParent(root);
+            animal.transform.position = pos;
+
+            if (kind == OGCreatureHabitKind.Bird) {
+                CreateChildPrimitive(animal.transform, PrimitiveType.Sphere, "Body", new Vector3(0f, 0.65f, 0f), new Vector3(0.55f, 0.38f, 0.42f), mat);
+                CreateChildPrimitive(animal.transform, PrimitiveType.Sphere, "Head", new Vector3(0f, 0.82f, 0.34f), Vector3.one * 0.2f, mat);
+                CreateChildPrimitive(animal.transform, PrimitiveType.Cube, "Wing_L", new Vector3(-0.34f, 0.64f, 0f), new Vector3(0.12f, 0.04f, 0.52f), mat);
+                CreateChildPrimitive(animal.transform, PrimitiveType.Cube, "Wing_R", new Vector3(0.34f, 0.64f, 0f), new Vector3(0.12f, 0.04f, 0.52f), mat);
+            }
+            else {
+                CreateChildPrimitive(animal.transform, PrimitiveType.Capsule, "Body", new Vector3(0f, 0.45f, 0f), new Vector3(0.55f, 0.45f, 0.85f), mat);
+                CreateChildPrimitive(animal.transform, PrimitiveType.Sphere, "Head", new Vector3(0f, 0.7f, 0.45f), Vector3.one * 0.28f, mat);
+            }
+
+            var health = animal.AddComponent<OGHealth>();
+            health.maxHealth = 12f;
+            health.currentHealth = 12f;
+            var habit = animal.AddComponent<OGCreatureHabitAgent>();
+            habit.habitKind = kind;
+            habit.nonCombatAnimal = true;
+            animal.AddComponent<OGPetCompanion>().enabled = false;
+            AddLabel(animal, name + "：会受惊 / 会找食物", Vector3.up * 1.35f, 0.07f);
+            return animal;
+        }
+
+        static GameObject ConfigureCreatureHabit(GameObject target, OGCreatureHabitKind kind) {
+            if (target == null) {
+                return null;
+            }
+
+            var habit = target.GetComponent<OGCreatureHabitAgent>();
+            if (habit == null) {
+                habit = target.AddComponent<OGCreatureHabitAgent>();
+            }
+
+            habit.habitKind = kind;
+            habit.nonCombatAnimal = kind == OGCreatureHabitKind.Rabbit || kind == OGCreatureHabitKind.Bird || kind == OGCreatureHabitKind.Deer || kind == OGCreatureHabitKind.Boar;
+            return target;
         }
 
         static GameObject AddEnemy(Transform root, string scene, string name, Vector3 pos, Material mat, float hp, bool tameable) {
@@ -1005,6 +1079,45 @@ namespace OneGamePrototype.EditorTools {
             var collider = river.GetComponent<Collider>();
             collider.isTrigger = true;
             AddLabel(river, "河流 / 饮水点", Vector3.up * 0.5f, 0.08f);
+        }
+
+        static GameObject AddEnvironmentVolume(Transform root, string name, OGEnvironmentEffectType effectType, Vector3 pos, Vector3 scale, Material mat, string label) {
+            var volume = CreatePrimitive(root, PrimitiveType.Cube, "OG_Environment_" + SafeName(name), pos, scale, mat);
+            foreach (var collider in volume.GetComponentsInChildren<Collider>(true)) {
+                collider.isTrigger = true;
+            }
+
+            var environment = volume.AddComponent<OGEnvironmentVolume>();
+            environment.Configure(effectType, label);
+            AddLabel(volume, label, Vector3.up * (scale.y * 0.55f + 0.35f), 0.07f);
+            return volume;
+        }
+
+        static void AddFireVisual(Transform root, string name, Vector3 pos) {
+            var fire = new GameObject("OG_" + SafeName(name));
+            fire.transform.SetParent(root);
+            fire.transform.position = pos;
+            var baseRing = CreateChildPrimitive(fire.transform, PrimitiveType.Cylinder, "StoneRing", new Vector3(0f, 0.08f, 0f), new Vector3(1.4f, 0.16f, 1.4f), Materials["Stone"]);
+            var flame = CreateChildPrimitive(fire.transform, PrimitiveType.Capsule, "Flame", new Vector3(0f, 0.68f, 0f), new Vector3(0.65f, 0.95f, 0.65f), Materials["FireOrange"]);
+            var glow = CreateChildPrimitive(fire.transform, PrimitiveType.Sphere, "WarmGlow", new Vector3(0f, 0.82f, 0f), Vector3.one * 1.6f, Materials["TransparentYellow"]);
+            RemoveColliders(baseRing);
+            RemoveColliders(flame);
+            RemoveColliders(glow);
+            AddLabel(fire, "营火", Vector3.up * 1.8f, 0.08f);
+        }
+
+        static GameObject AddBaitPoint(Transform root, string name, Vector3 pos, string baitType, Material mat, string label) {
+            var bait = CreatePrimitive(root, PrimitiveType.Sphere, "OG_Bait_" + SafeName(name), pos, Vector3.one * 0.35f, mat);
+            var source = bait.AddComponent<OGBaitSource>();
+            source.baitType = baitType;
+            source.attractionRange = 8f;
+            var collider = bait.GetComponent<Collider>();
+            if (collider != null) {
+                collider.isTrigger = true;
+            }
+
+            AddLabel(bait, label, Vector3.up * 0.65f, 0.065f);
+            return bait;
         }
 
         static void AddCrackEvent(Transform root, Vector3 pos) {
@@ -1444,6 +1557,8 @@ namespace OneGamePrototype.EditorTools {
             AddMaterial("PortalBlue", new Color(0.05f, 0.45f, 1f, 1f));
             AddMaterial("TransparentBlue", new Color(0.1f, 0.75f, 1f, 0.35f));
             AddMaterial("TransparentPurple", new Color(0.55f, 0.1f, 0.95f, 0.35f));
+            AddMaterial("TransparentGreen", new Color(0.1f, 0.85f, 0.32f, 0.28f));
+            AddMaterial("TransparentYellow", new Color(1f, 0.85f, 0.1f, 0.28f));
             AddMaterial("MysticGold", new Color(1f, 0.86f, 0.25f, 1f));
             AddMaterial("MagicPurple", new Color(0.55f, 0.18f, 0.95f, 1f));
             AddMaterial("DungeonPurple", new Color(0.22f, 0.09f, 0.35f, 1f));

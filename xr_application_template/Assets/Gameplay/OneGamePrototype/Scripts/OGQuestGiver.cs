@@ -28,6 +28,10 @@ namespace OneGamePrototype {
                     state.RemoveItem(requiredItemId, requiredItemCount);
                     GiveReward(state);
                     state.CompleteQuest(questId);
+                    var memory = GetComponent<OGNpcMemory>();
+                    if (memory != null) {
+                        memory.RememberQuestCompleted(questId);
+                    }
                     return;
                 }
 

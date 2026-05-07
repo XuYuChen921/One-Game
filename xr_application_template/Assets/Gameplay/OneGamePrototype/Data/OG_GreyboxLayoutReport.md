@@ -23,3 +23,5 @@ Main rules:
 - Scene travel uses the newbie village as the public hub, while the home meadow stays a private soul-anchor space.
 - Arrival spawn points are placed beside the correct reverse portal, kept outside confirm distance, and rotated toward current scene content.
 - `PlayerStart` is reserved for first entry, death/fallback recovery, and editor smoke testing; normal cross-scene travel targets named `From...` spawns.
+- Ecology volumes now drive shade, water, fire safety, heat, and poison mist effects through `OGEnvironmentVolume` plus `OGPlayerEnvironmentSensor`.
+- Animals and monsters use `OGCreatureHabitAgent`: small animals react to bait and player distance, while wolves/spiders reduce aggression near fire.

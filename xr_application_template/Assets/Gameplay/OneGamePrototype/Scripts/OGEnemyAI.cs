@@ -21,11 +21,13 @@ namespace OneGamePrototype {
             float lastAttack;
             Vector3 startPosition;
             OGHealth health;
+            OGCreatureHabitAgent habit;
 
             void Start() {
                 ApplyDefinition();
                 startPosition = transform.position;
                 health = GetComponent<OGHealth>();
+                habit = GetComponent<OGCreatureHabitAgent>();
             }
 
             public void ApplyDefinition() {
@@ -60,7 +62,13 @@ namespace OneGamePrototype {
                 }
 
                 float distance = Vector3.Distance(transform.position, target.position);
-                if (distance > aggroRange) {
+                if (habit != null && habit.ShouldAvoidPlayer(target)) {
+                    habit.AvoidPlayer(target, 1.4f);
+                    return;
+                }
+
+                float effectiveAggroRange = aggroRange * (habit != null ? habit.AggroRangeMultiplier() : 1f);
+                if (distance > effectiveAggroRange) {
                     Patrol();
                     return;
                 }

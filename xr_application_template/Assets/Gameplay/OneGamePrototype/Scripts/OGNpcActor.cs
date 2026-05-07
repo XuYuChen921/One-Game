@@ -27,6 +27,11 @@ namespace OneGamePrototype {
                 if (quest != null) {
                     quest.HandleQuest();
                 }
+
+                var memory = GetComponent<OGNpcMemory>();
+                if (memory != null) {
+                    OGGameState.Require().Log(memory.BuildSummary());
+                }
             }
         }
 

@@ -1,6 +1,6 @@
 # OneGame 1.0 Greybox Route Report
 
-Generated at: 2026-05-02 00:25:12
+Generated at: 2026-05-08 00:22:50
 
 ## Build Settings
 
@@ -8,16 +8,16 @@ Generated at: 2026-05-02 00:25:12
 
 ## Global Portal Target Check
 
-- OK: OG_00_TutorialTraining portal `OG_Tutorial_Portal_前往家园` lands at `OG_01_HomeMeadow/FromTutorial`, 3.83m from reverse portal `OG_Home_Portal_返回教学场`, facing scene content.
-- OK: OG_01_HomeMeadow portal `OG_Home_Portal_前往新手村` lands at `OG_02_NewbieVillage/FromHome`, 3.08m from reverse portal `OG_Village_Portal_返回家园`, facing scene content.
+- OK: OG_00_TutorialTraining portal `OG_Tutorial_Portal_前往家园` lands at `OG_01_HomeMeadow/FromTutorial`, 4.40m from reverse portal `OG_Home_Portal_返回教学场`, facing scene content.
+- OK: OG_01_HomeMeadow portal `OG_Home_Portal_前往新手村` lands at `OG_02_NewbieVillage/FromHome`, 4.40m from reverse portal `OG_Village_Portal_返回家园`, facing scene content.
 - OK: OG_01_HomeMeadow portal `OG_Home_Portal_返回教学场` lands at `OG_00_TutorialTraining/FromHome`, 4.40m from reverse portal `OG_Tutorial_Portal_前往家园`, facing scene content.
 - OK: OG_02_NewbieVillage portal `OG_Village_Portal_返回家园` lands at `OG_01_HomeMeadow/FromVillage`, 4.40m from reverse portal `OG_Home_Portal_前往新手村`, facing scene content.
 - OK: OG_02_NewbieVillage portal `OG_Village_Portal_前往晨风森林` lands at `OG_03_DawnwindForest/FromVillage`, 4.40m from reverse portal `OG_Forest_Portal_返回新手村`, facing scene content.
 - OK: OG_02_NewbieVillage portal `OG_Village_Portal_前往黑石矿道` lands at `OG_04_BlackstoneMine/FromVillage`, 4.40m from reverse portal `OG_Mine_Portal_返回新手村`, facing scene content.
-- OK: OG_03_DawnwindForest portal `OG_Forest_Portal_返回新手村` lands at `OG_02_NewbieVillage/FromForest`, 4.40m from reverse portal `OG_Village_Portal_前往晨风森林`, facing scene content.
 - OK: OG_03_DawnwindForest portal `OG_DungeonEntrance_废弃守护者哨站` lands at `OG_Dungeon_GuardianOutpost/FromForest`, 5.00m from reverse portal `OG_GuardianOutpost_Portal_出口`, facing scene content.
 - OK: OG_03_DawnwindForest portal `OG_DungeonEntrance_森林狼穴` lands at `OG_Dungeon_WolfDen/FromForest`, 5.00m from reverse portal `OG_WolfDen_Portal_出口`, facing scene content.
 - OK: OG_03_DawnwindForest portal `OG_DungeonEntrance_毒蛛洞` lands at `OG_Dungeon_SpiderCave/FromForest`, 5.00m from reverse portal `OG_SpiderCave_Portal_出口`, facing scene content.
+- OK: OG_03_DawnwindForest portal `OG_Forest_Portal_返回新手村` lands at `OG_02_NewbieVillage/FromForest`, 4.40m from reverse portal `OG_Village_Portal_前往晨风森林`, facing scene content.
 - OK: OG_04_BlackstoneMine portal `OG_DungeonEntrance_黑石深层` lands at `OG_Dungeon_BlackstoneDeep/FromMine`, 5.00m from reverse portal `OG_BlackstoneDeep_Portal_出口`, facing scene content.
 - OK: OG_04_BlackstoneMine portal `OG_Mine_Portal_返回新手村` lands at `OG_02_NewbieVillage/FromMine`, 4.40m from reverse portal `OG_Village_Portal_前往黑石矿道`, facing scene content.
 - OK: OG_Dungeon_SpiderCave portal `OG_SpiderCave_Portal_出口` lands at `OG_03_DawnwindForest/FromSpiderCave`, 4.40m from reverse portal `OG_DungeonEntrance_毒蛛洞`, facing scene content.
@@ -55,14 +55,14 @@ Generated at: 2026-05-02 00:25:12
 
 ### OG_01_HomeMeadow
 
-- Spawn points: FromTutorial, FromVillage, PlayerStart
+- Spawn points: PlayerStart, FromTutorial, FromVillage
 - Portals: 2
   - `OG_Home_Portal_前往新手村` -> `OG_02_NewbieVillage` / `FromHome`
   - `OG_Home_Portal_返回教学场` -> `OG_00_TutorialTraining` / `FromHome`
 
 ### OG_02_NewbieVillage
 
-- Spawn points: FromHome, PlayerStart, FromForest, FromMine
+- Spawn points: FromForest, FromHome, FromMine, PlayerStart
 - Portals: 3
   - `OG_Village_Portal_返回家园` -> `OG_01_HomeMeadow` / `FromVillage`
   - `OG_Village_Portal_前往晨风森林` -> `OG_03_DawnwindForest` / `FromVillage`
@@ -70,12 +70,12 @@ Generated at: 2026-05-02 00:25:12
 
 ### OG_03_DawnwindForest
 
-- Spawn points: FromWolfDen, FromVillage, PlayerStart, FromSpiderCave, FromGuardianOutpost
+- Spawn points: FromGuardianOutpost, FromVillage, FromWolfDen, PlayerStart, FromSpiderCave
 - Portals: 4
-  - `OG_Forest_Portal_返回新手村` -> `OG_02_NewbieVillage` / `FromForest`
   - `OG_DungeonEntrance_废弃守护者哨站` -> `OG_Dungeon_GuardianOutpost` / `FromForest`
   - `OG_DungeonEntrance_森林狼穴` -> `OG_Dungeon_WolfDen` / `FromForest`
   - `OG_DungeonEntrance_毒蛛洞` -> `OG_Dungeon_SpiderCave` / `FromForest`
+  - `OG_Forest_Portal_返回新手村` -> `OG_02_NewbieVillage` / `FromForest`
 
 ### OG_04_BlackstoneMine
 
@@ -92,13 +92,13 @@ Generated at: 2026-05-02 00:25:12
 
 ### OG_Dungeon_WolfDen
 
-- Spawn points: FromForest, PlayerStart
+- Spawn points: PlayerStart, FromForest
 - Portals: 1
   - `OG_WolfDen_Portal_出口` -> `OG_03_DawnwindForest` / `FromWolfDen`
 
 ### OG_Dungeon_GuardianOutpost
 
-- Spawn points: PlayerStart, FromForest
+- Spawn points: FromForest, PlayerStart
 - Portals: 1
   - `OG_GuardianOutpost_Portal_出口` -> `OG_03_DawnwindForest` / `FromGuardianOutpost`
 
